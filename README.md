@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-#### I'm a Full-Stack Developer studying in Bothell, Washington.
+#### I'm a freshman at UC Berkeley studying Computer Science.
 
 ##### NOW
 
@@ -9,7 +9,7 @@
 
 ##### BIO
 
-- 🏢 I'm currently a student at **North Creek High School**
+- 🏢 I'm currently a student at **UC Berkeley**
 - ⚙️ I use daily: `.js`, `.html`, `.css`, `.dart`, `.psd`, `.ai`
 - 🌍 I'm mostly active within the **App Development Community**
 - 🌱 Learning about **Cloud Computing**
