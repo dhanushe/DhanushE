@@ -1,18 +1,25 @@
-### Hi there 👋
+# Hi there! 👋
 
-#### I'm a student at UC Berkeley studying Computer Science.
+I'm **Dhanush**, a Computer Science student at UC Berkeley passionate about creating innovative solutions and beautiful user experiences.
 
-##### NOW
+## 🚀 What I'm up to
 
-- ✨ Inventing the next student to teacher communication platform;
-- 📖 Studying for Exams;
+- ✨ **Building** the next-generation student-teacher communication platform
+- 📚 **Studying** hard for upcoming exams
+- 🌱 **Learning** about Cloud Computing and distributed systems
 
-##### BIO
+## 💻 About me
 
-- 🏢 I'm currently a student at **UC Berkeley**
-- ⚙️ I use daily: `.swift`, `.js`, `.html`, `.css`, `.dart`, `.psd`, `.ai`
-- 🌍 I'm mostly active within the **App Development Community**
-- 🌱 Learning about **Cloud Computing**
-- 💬 Ping me about **design**, **development**, **ios**, **flutter**
-- 📫 Reach me: dhanush.eashwar@gmail.com
-- ⚡️ Fun fact: I'm a huge fan of Apple Products
+**🎓 Education:** Computer Science @ UC Berkeley  
+**🛠️ Daily toolkit:** Swift, JavaScript, HTML/CSS, Dart, Photoshop, Illustrator  
+**🌍 Community:** Active in the App Development ecosystem  
+**💡 Interests:** iOS development, Flutter, UI/UX design  
+
+## 📬 Let's connect!
+
+- 💌 **Email:** [dhanush.eashwar@gmail.com](mailto:dhanush.eashwar@gmail.com)
+- 💬 **Chat about:** Design, development, iOS, Flutter, or anything tech!
+
+---
+
+⚡ **Fun fact:** I'm a huge Apple enthusiast and love exploring the latest in mobile technology!
