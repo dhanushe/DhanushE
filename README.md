@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-#### I'm a student at UC Berkeley studying Computer Science.
+#### I'm an awesome student at UC Berkeley studying Computer Science.
 
 ##### NOW
 
