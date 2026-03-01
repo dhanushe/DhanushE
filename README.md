@@ -1,4 +1,4 @@
-### Hi there 👋
+### Hi there 👋 😊
 
 #### I'm a student at UC Berkeley studying Computer Science.
 
